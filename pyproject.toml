@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gradleak"
+version = "0.1.0"
+description = "Gradient-based privacy auditor for open-weights LLMs: LiSSA influence functions, gradient-matching MIA, and canary-based extraction detection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sushaan K" }]
+keywords = ["llm", "privacy", "membership-inference", "influence-functions", "lissa", "canary", "lira", "nist-ai-rmf", "ai-security"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Security",
+]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://github.com/techmede/gradleak"
+Issues = "https://github.com/techmede/gradleak/issues"
+
+[tool.setuptools.packages.find]
+include = ["gradleak*"]
+exclude = ["tests*", "examples*"]
